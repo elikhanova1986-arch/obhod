@@ -1,12 +1,8 @@
-hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:46102/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 1
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:46102/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 2
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.40.108:46102/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 3
-hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:46102/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 4
-hysteria2://v091qdINXDGSRwqBl9LqXg@206.245.152.247:2087/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 5
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:46107/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl7.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 6
-hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:46107/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl7.the-tech.studio&alpn=h3#🇪🇺 Быстрый ⚡️| 7
-
-
+hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:443?sni=fi1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый ⚡️| 1
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:443?sni=fi1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый ⚡️| 2
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.40.108:443?sni=fi1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый ⚡️| 3
+hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:443?sni=fi1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый ⚡️| 4
+hysteria2://v091qdINXDGSRwqBl9LqXg@fi1.the-tech.studio:2087?sni=fi1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый ⚡️| 5
 vless://a64d2baf-fb07-432f-9a54-5b9931b30cfb@187.54.0.129:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.sciencedirect.com&pbk=05ZMGI4Lq1IkIUXt77kc2SA-q9IDf9I08tK2oPUl1k4&sid=a2b2c4d4a1b2c3d5&fp=firefox#🇵🇱 Польша
 vless://a64d2baf-fb07-432f-9a54-5b9931b30cfb@48.103.138.77:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.sciencedirect.com&pbk=05ZMGI4Lq1IkIUXt77kc2SA-q9IDf9I08tK2oPUl1k4&sid=a2b2c4d4a1b2c3d5&fp=firefox#🇮🇹 Италия
 vless://a64d2baf-fb07-432f-9a54-5b9931b30cfb@191.44.118.63:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.sciencedirect.com&pbk=05ZMGI4Lq1IkIUXt77kc2SA-q9IDf9I08tK2oPUl1k4&sid=a2b2c4d4a1b2c3d5&fp=firefox#🇧🇾 Беларусь
