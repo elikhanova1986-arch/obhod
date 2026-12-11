@@ -1,27 +1,49 @@
-vless://c59b2fa3-c8f7-4fb1-89a0-7c5589de92e2@renderer-bridge-6-8.mirra.now:443/?type=grpc&mode=gun&serviceName=VideoRenderer&security=tls&sni=renderer-bridge-6-8.mirra.now&alpn=h2&fp=firefox#🇱🇨 Авто-Глушилка | 1
-vless://c59b2fa3-c8f7-4fb1-89a0-7c5589de92e2@renderer-bridge-6-8.mirra.now:443/?type=grpc&mode=gun&serviceName=VideoRenderer&security=tls&sni=renderer-bridge-6-8.mirra.now&alpn=h2&fp=firefox%23%F0%9F%87%B3%F0%9F%87%B1%20%D0%90%D0%BD%D1%82%D0%B8%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%202%#🇱🇨 Авто-Глушилка | 2
-vless://c59b2fa3-c8f7-4fb1-89a0-7c5589de92e2@renderer-bridge-6-8.mirra.now:443/?type=grpc&mode=gun&serviceName=VideoRenderer&security=tls&sni=renderer-bridge-6-8.mirra.now&alpn=h2&fp=firefox%23%F0%9F%87%B3%F0%9F%87%B1%20%D0%90%D0%BD%D1%82%D0%B8%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%203%0A#🇱🇨 Авто-Глушилка | 3
-
-# салт 
-
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:17443/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=netherlands.the-tech.studio&alpn=h3#🇦🇪 Быстрый⚡️| 1
-hysteria2://v091qdINXDGSRwqBl9LqXg@45.90.34.48:17443/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=netherlands.the-tech.studio&alpn=h3#🇦🇪 Быстрый⚡️| 2
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.40.108:17443/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=netherlands.the-tech.studio&alpn=h3#🇦🇪 Быстрый⚡️| 3
-hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:46107/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl7.the-tech.studio&alpn=h3#🇦🇪 Быстрый⚡️| 4
-hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:46102/?fm=%257B%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=nl2.the-tech.studio&alpn=h3#🇦🇪 Быстрый⚡️| 5
-# проку
-vless://91e1e700-29c1-4cf4-99fe-49632ed1bca2@at.shard-2b7c.com:443/?encryption=none&flow=xtls-rprx-vision&security=reality&sni=at.shard-2b7c.com&fp=firefox&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&sid=98753667b2406829&type=tcp&headerType=none#🇳🇱 Быстрый⚡️| 6
-vless://91e1e700-29c1-4cf4-99fe-49632ed1bca2@pl1.relay-9e0b.com:443/?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl1.relay-9e0b.com&fp=firefox&pbk=JoIT56dCrKkeYJWSPA6-rllSqlXYKPg1rC2w7D_xogU&sid=212a8beb0ea4817b&type=tcp&headerType=none#🇳🇱 Быстрый⚡️| 7
-vless://91e1e700-29c1-4cf4-99fe-49632ed1bca2@nl1.shard-2b7c.com:443/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=nl1.shard-2b7c.com&pbk=X7y7GGY_pGPtTwr-9k0OKZBuE_n5MVeFkNXou7TQ_DY&sid=41b42908df0833a6#🇳🇱 Быстрый⚡️| 8
-vless://91e1e700-29c1-4cf4-99fe-49632ed1bca2@194.87.159.185:443/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=aer.storage-f4a1.com&pbk=0MGC-zWxPBkP1p2pq5Al6O1M7hicmpdAdb_AeOmUL1o&sid=41a2094624ed725c#🇳🇱 Быстрый⚡️| 9
-vless://91e1e700-29c1-4cf4-99fe-49632ed1bca2@194.87.159.185:5443/?encryption=none&flow=xtls-rprx-vision&security=reality&sni=trr2.storage-f4a1.com&fp=firefox&pbk=9Cvc0oWRlVA0HZ9Uv8gKdBPjFiUcFBazPAsqDoZUgmc&sid=38b849f18dc32ecb&type=tcp&headerType=none#🇳🇱 Быстрый⚡️| 10
-# ф2
-vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443/?encryption=none&security=tls&sni=fr45176.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&host=fr45176.cdn-video.pro&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 11
-vless://7143fc88-bee6-419b-8649-5c05fa7ed659@fl14451.cdn-video.pro:443/?encryption=none&security=tls&sni=fl14451.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 12
-vless://7143fc88-bee6-419b-8649-5c05fa7ed659@est79175.cdn-video.pro:443/?encryption=none&security=tls&sni=est79175.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 13
-vless://7143fc88-bee6-419b-8649-5c05fa7ed659@de3758.cdn-video.pro:443/?encryption=none&security=tls&sni=de3758.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 14
-vless://7143fc88-bee6-15b3-8649-5c05fa7ed659@94.228.118.176:443/?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ws-api.oneme.ru&fp=qq&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&type=tcp&headerType=none#🇨🇦 Быстрый⚡️| 15
-# алиvless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@5.129.203.253:443/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=id.vk.ru&pbk=b_Tuv-M9-D3c435B_kuhcA8eomjzVlRL2VIJa2654mc&sid=a4c3d1b4b2c4#🇬🇪 Грузия
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443/?encryption=none&security=tls&sni=fr45176.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&host=fr45176.cdn-video.pro&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 1
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@fl14451.cdn-video.pro:443/?encryption=none&security=tls&sni=fl14451.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 2
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@est79175.cdn-video.pro:443/?encryption=none&security=tls&sni=est79175.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 3
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@de3758.cdn-video.pro:443/?encryption=none&security=tls&sni=de3758.cdn-video.pro&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Frealtime%2Fv1%2Fwebsocket#🇨🇦 Быстрый⚡️| 4
+vless://7143fc88-bee6-15b3-8649-5c05fa7ed659@94.228.118.176:443/?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ws-api.oneme.ru&fp=qq&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&type=tcp&headerType=none#🇨🇦 Быстрый⚡️| 5
+# али
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@de19117.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=de19117.cdn-video.pro&path=/realtime/v1/websocket#🇸🇮 Быстрый⚡️| 6
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@ne37220.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ne37220.cdn-video.pro&path=/realtime/v1/websocket#🇳🇿 Быстрый⚡️| 7
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@ne37116.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ne37116.cdn-video.pro&path=/realtime/v1/websocket#🇫🇷 Быстрый⚡️| 8
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=ne37116.cdn-video.pro&path=/realtime/v1/websocket#🇧🇪 Быстрый⚡️| 9
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=ne45103.cdn-video.pro&path=/realtime/v1/websocket#🇸🇪 Быстрый⚡️| 10
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=ne37220.cdn-video.pro&path=/realtime/v1/websocket#🇨🇱 Быстрый⚡️| 11
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@ne45103.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ne45103.cdn-video.pro&path=/realtime/v1/websocket#🇮🇪 Быстрый⚡️| 12
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@fl2173.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=fl2173.cdn-video.pro&path=/realtime/v1/websocket#🇪🇸 Быстрый⚡️| 13
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@fl7919.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=fl7919.cdn-video.pro&path=/realtime/v1/websocket#🇲🇽 Быстрый⚡️| 14
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@fl14451.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=fl14451.cdn-video.pro&path=/realtime/v1/websocket#🇳🇴 Быстрый⚡️| 15
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=pl187109.cdn-video.pro&path=/realtime/v1/websocket#🇸🇮 Быстрый⚡️| 16
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@est79175.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=est79175.cdn-video.pro&path=/realtime/v1/websocket#🇹🇭 Быстрый⚡️| 17
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@sg45247.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=sg45247.cdn-video.pro&path=/realtime/v1/websocket#🇵🇭 Быстрый⚡️| 18
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@de3758.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=de3758.cdn-video.pro&path=/realtime/v1/websocket#🇪🇸 Быстрый⚡️| 19
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@tr19894.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=tr19894.cdn-video.pro&path=/realtime/v1/websocket#🇧🇾 Быстрый⚡️| 20
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@tr13228.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=tr13228.cdn-video.pro&path=/realtime/v1/websocket#🇬🇪 Быстрый⚡️| 21
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@tr206214.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=tr206214.cdn-video.pro&path=/realtime/v1/websocket#🇯🇵 Быстрый⚡️| 22
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@ne187135.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ne187135.cdn-video.pro&path=/realtime/v1/websocket#🇭🇷 Быстрый⚡️| 23
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@ne185119.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ne185119.cdn-video.pro&path=/realtime/v1/websocket#🇨🇦 Быстрый⚡️| 24
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=fr45176.cdn-video.pro&path=/realtime/v1/websocket#🇰🇿 Быстрый⚡️| 25
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=us582.cdn-video.pro&path=/realtime/v1/websocket#🇲🇽 Быстрый⚡️| 26
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=pl80111.cdn-video.pro&path=/realtime/v1/websocket#🇨🇱 Быстрый⚡️| 27
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=est21795.cdn-video.pro&path=/realtime/v1/websocket#🇳🇿 Быстрый⚡️| 28
+vless://7143fc88-bee6-419b-8649-5c05fa7ed659@152.228.99.40:443?encryption=none&type=ws&security=tls&sni=tr206214.cdn-video.pro&path=/realtime/v1/websocket#🇪🇪 Быстрый⚡️| 29
+vless://7143fc88-bee6-0457-8649-5c05fa7ed659@185.42.24.252:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=apple.com&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&fp=qq#🇨🇾 Быстрый⚡️| 30
+vless://7143fc88-bee6-0457-8649-5c05fa7ed659@94.228.118.176:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=api-gost.oneme.ru&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&fp=qq#🇳🇿 Быстрый⚡️| 31
+vless://7143fc88-bee6-0457-8649-5c05fa7ed659@ru178147.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ru178147.cdn-video.pro&path=/realtime/v1/websocket#🇳🇱 Быстрый⚡️| 32
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTb3FyR2JTRE5aWVJqVlkxcl9GZ01zenR6ZmNmbWQyZw==@alisavpn.cc:1234#🇸🇰 Быстрый⚡️| 33
+vless://7143fc88-bee6-15b3-8649-5c05fa7ed659@94.228.118.176:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=api-gost.oneme.ru&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&fp=qq#🇩🇰 Быстрый⚡️| 34
+vless://7143fc88-bee6-15b3-8649-5c05fa7ed659@ru178147.cdn-video.pro:443?encryption=none&type=ws&security=tls&sni=ru178147.cdn-video.pro&path=/realtime/v1/websocket#🇧🇬 Быстрый⚡️| 35
+vless://93bf3af7-27b0-4740-b16e-311699582671@de-2.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=de-2.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇩🇪 Германия
+vless://93bf3af7-27b0-4740-b16e-311699582671@de-1.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=de-1.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇩🇪 Германия
+vless://93bf3af7-27b0-4740-b16e-311699582671@pl-2.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=pl-2.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇵🇱 Польша
+vless://93bf3af7-27b0-4740-b16e-311699582671@pl-1.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=pl-1.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇵🇱 Польша
+vless://93bf3af7-27b0-4740-b16e-311699582671@fi2c.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=fi2c.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇫🇮 Финляндия
+vless://93bf3af7-27b0-4740-b16e-311699582671@fi1c.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=fi1c.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇫🇮 Финляндия
+vless://93bf3af7-27b0-4740-b16e-311699582671@nl-2.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=nl-2.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇳🇱 Нидерланды
+vless://93bf3af7-27b0-4740-b16e-311699582671@nl-1.voxicheck.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=nl-1.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=qq#🇳🇱 Нидерланды
+vless://93bf3af7-27b0-4740-b16e-311699582671@89.208.197.144:8447?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=es1c.voxicheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&fp=firefox#🇪🇪 Эстония
+vless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@5.129.203.253:443/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=id.vk.ru&pbk=b_Tuv-M9-D3c435B_kuhcA8eomjzVlRL2VIJa2654mc&sid=a4c3d1b4b2c4#🇬🇪 Грузия
 vless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@188.225.76.127:443/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=id.vk.ru&pbk=lkGXWh_z2SL4tUeJINgoqC6ntrr1FYuW7BNvqFjysV4&sid=c89040a462495f40#🇳🇱 Нидерланды
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@se-vless-entry.the-tech.studio:32443/?type=tcp&headerType=none&security=reality&fp=firefox&sni=se1.the-tech.studio&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=529f6d94d0fe7918#🇹🇷 Турция
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443/?type=tcp&headerType=none&security=reality&fp=firefox&sni=se1.the-tech.studio&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=529f6d94d0fe7918#🇧🇬 Болгария
@@ -66,4 +88,3 @@ vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@217.198.13.11:443/?flow=xtls-rprx-v
 vless://c816cbf1-e6fc-0001-a6a2-d24d88a0b7f3@185.178.208.167:443/?type=ws&host=fade.api.14887277.xyz&path=/session-ws&security=tls&sni=bioton-trade.ru&alpn=http/1.1&fp=firefox#🇨🇳 Китай
 vless://96544c2f-2199-4cf2-bffc-df7e0105051e@151.248.116.172:4053/?type=grpc&mode=gun&serviceName=sx2053&security=reality&fp=firefox&sni=dzen.ru&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60#🇦🇲 Армения
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@45.133.149.212:25323/?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=cdn-usa.peregrine-sub.net&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085#🇦🇪 ОАЭ
-
