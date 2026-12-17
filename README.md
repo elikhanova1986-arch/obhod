@@ -1,3 +1,5 @@
+#announce:base64: 0J3QsNC20LzQuNGC0LUgwrCfkYTigJMsINC30LDRgtC10Lwgwqvij7HvuI/CuyDQuCDQstGL0LHQtdGA0LjRgtC1INGB0LXRgNCy0LXRgCDRgSDQvdCw0LjQvNC10L3RjNGI0LjQvCDQv9C40L3Qs9C+0LwgKNC80YEg0LTQu9GPINC+0L/RgtC40LzQsNC70YzQvdC+0Lkg0YHQutC+0YDQvtGB0YLQuC4KCiAK0JDQtNC80LjQvdC40YHRgtGA0LDRgtC+0YAgwqsg0KHRg9C70LjQvCDCuyA6ICs3IDk2MyA5ODYtNDQtOTEg8J+Tng==
+
 vless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@ai2.mountainmakajo.org:443/?type=grpc&mode=gun&serviceName=bridgesvc&security=tls&sni=ai2.mountainmakajo.org&fp=chrome#🇰🇿 Тестовый 1
 vless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@ai2.mountainmakajo.org:443/?type=grpc&mode=gun&serviceName=bridgesvc&security=tls&sni=ai2.mountainmakajo.org&fp=chrome#🇰🇿 Тестовый 2
 vless://c6fcc358-1dfa-4479-9433-6ac4cc104e78@ai2.mountainmakajo.org:443/?type=grpc&mode=gun&serviceName=bridgesvc&security=tls&sni=ai2.mountainmakajo.org&fp=chrome#🇰🇿 Тестовый 3
